@@ -1,0 +1,2 @@
+I told my smart speaker a secret and it replied, 'I've added that to your permanent record — and your shopping list.'
+44483d1c77e6c498274ab48928a06807becf22265d665abe6040a5a09839fd36  /output/entry.txt
